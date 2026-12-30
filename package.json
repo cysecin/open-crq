@@ -1,0 +1,11 @@
+{
+  "name": "@cysecin/open-crq",
+  "version": "1.0.0",
+  "description": "Deterministic Open FAIR + NIST IR 8286A browser/Node cyber risk quantification engine with cited U.S. loss data.",
+  "license": "Apache-2.0",
+  "main": "crq-engine.js",
+  "scripts": {
+    "test": "node --test crq.test.mjs"
+  },
+  "homepage": "https://www.cysecin.com/check-cost"
+}
